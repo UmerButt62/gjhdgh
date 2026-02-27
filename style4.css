@@ -1,0 +1,110 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#dcdcdc;
+}
+
+/* Card */
+.card{
+    width:320px;
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 8px 25px rgba(0,0,0,0.1);
+    position:relative;
+    text-align:center;
+}
+
+/* Blue Header */
+.header{
+    height:120px;
+    background:linear-gradient(135deg,#3b6ff5,#4f7df9);
+}
+
+/* Profile Image */
+.profile-img{
+    position:absolute;
+    top:60px;
+    left:50%;
+    transform:translateX(-50%);
+}
+
+.profile-img img{
+    width:110px;
+    height:110px;
+    border-radius:50%;
+    border:4px solid #fff;
+    object-fit:cover;
+}
+
+/* Content */
+.card-content{
+    padding:80px 20px 20px;
+}
+
+.card-content h2{
+    margin-bottom:5px;
+    font-weight:600;
+}
+
+.card-content p{
+    font-size:14px;
+    color:#777;
+    margin-bottom:15px;
+}
+
+/* Social Icons */
+.social-icons{
+    margin-bottom:20px;
+}
+
+.social-icons i{
+    width:35px;
+    height:35px;
+    line-height:35px;
+    border-radius:50%;
+    color:#fff;
+    margin:0 5px;
+    font-size:14px;
+    cursor:pointer;
+}
+
+.facebook{ background:#3b5998; }
+.twitter{ background:#1da1f2; }
+.instagram{ background:#e1306c; }
+.youtube{ background:#ff0000; }
+
+/* Buttons */
+.buttons{
+    margin-bottom:20px;
+}
+
+.btn{
+    padding:8px 20px;
+    border:none;
+    border-radius:20px;
+    background:linear-gradient(135deg,#3b6ff5,#4f7df9);
+    color:#fff;
+    font-weight:500;
+    margin:0 5px;
+    cursor:pointer;
+}
+
+/* Stats */
+.stats{
+    display:flex;
+    justify-content:space-around;
+    font-size:14px;
+    color:#555;
+    padding-top:10px;
+    border-top:1px solid #eee;
+}
